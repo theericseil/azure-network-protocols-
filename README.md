@@ -16,16 +16,64 @@ This tutorial outlines the implementation of on-premises Active Directory within
 <h2>Operating Systems Used </h2>
 
 - Windows Server 2022
-- Windows 10 (21H2)
+- Windows 11 Pro (21H2)
 
 <h2>High-Level Deployment and Configuration Steps</h2>
+Setup Domain Controller in Azure
 
-- Step 1
-- Step 2
-- Step 3
-- Step 4
+1. Create a Resource Group
+
+2. Create a Virtual Network and Subnet
+
+3. Create the Domain Controller VM (Windows Server 2022) named “DC-1”
+
+4. After VM is created, set Domain Controller’s NIC Private IP address to be static
+
+5. Log into the VM and disable the Windows Firewall (for testing connectivity)
+
+Setup Client in Azure
+
+1. Create the Client VM (Windows 11 Pro) named “Client-1”
+
+2. Attach it to the same region and Virtual Network as DC-1
+
+3. After VM is created, set Client-1’s DNS settings to DC-1’s Private IP address
+
+4. From the Azure Portal, restart Client-1
+
+5. Login to Client-1
+   
+7. Attempt to ping DC-1’s private IP address
+
+8. Ensure the ping succeeded
+
+9. From Client-1, open PowerShell and run ipconfig /all
+
+10. The output for the DNS settings should show DC-1’s private IP Address
 
 <h2>Deployment and Configuration Steps</h2>
+Install Active Directory
+
+1. Login to DC-1 and install Active Directory Domain Services
+
+2. Promote as a DC: Setup a new forest as mydomain.com (can be anything, just remember what it is)
+
+3. Restart and then log back into DC-1 as user: mydomain.com\labuser
+
+Create a Domain Admin user within the domain
+
+1. In Active Directory Users and Computers (ADUC), create an Organizational Unit (OU) called “_EMPLOYEES”
+
+2.Create a new OU named “_ADMINS”
+
+3. Create a new employee named “Jane Doe” (same password) with the username of “jane_admin” / Cyberlab123!
+
+4. Add jane_admin to the “Domain Admins” Security Group
+
+5. Log out / close the connection to DC-1 and log back in as “mydomain.com\jane_admin”
+   User jane_admin asadmin account 
+
+
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
