@@ -71,9 +71,18 @@ Create a Domain Admin user within the domain
 4. Add jane_admin to the “Domain Admins” Security Group
 
 5. Log out / close the connection to DC-1 and log back in as “mydomain.com\jane_admin”
-   User jane_admin asadmin account 
+   User jane_admin asadmin account
 
+Client Admin Side
 
+1. Login to Client-1 as the original local admin (labuser) and join it to the domain (computer will restart)
+
+2. Login to the Domain Controller and verify Client-1 shows up in ADUC
+
+3. Create a new OU named “_CLIENTS” and drag Client-1 into there
+
+Come Back Here
+__
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
