@@ -81,7 +81,20 @@ Client Admin Side
 
 3. Create a new OU named “_CLIENTS” and drag Client-1 into there
 
-Come Back Here
+
+Create a bunch of additional users and attempt to log into client-1 with one of the users
+
+1. Login to DC-1 as jane_admin
+
+2. Open PowerShell_ise as an administrator
+
+3. Create a new File and paste the contents of the script into it
+
+4. Run the script and observe the accounts being created
+
+5. When finished, open ADUC and observe the accounts in the appropriate OU　(_EMPLOYEES)
+   attempt to log into Client-1 with one of the accounts (take note of the password in the script)
+
 __
 
 <p>
