@@ -122,10 +122,11 @@ Create a bunch of additional users and attempt to log into client-1 with one of 
 
    <img src="create-users-1.png" alt="osTicket logo"/>
    <img src="create-users-2.png" alt="osTicket logo"/>
-<<<<<<< HEAD
 
 __
-=======
 _
 <h2>End of Lab</h2>
+<<<<<<< HEAD
 >>>>>>> c5b9608fc102429c3dca10a0aba64c37ab446bc
+=======
+>>>>>>> d090ab8677c42cd73bfb4df7dd73f0d2756ce2d2
