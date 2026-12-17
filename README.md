@@ -119,5 +119,10 @@ Create a bunch of additional users and attempt to log into client-1 with one of 
 
 5. When finished, open ADUC and observe the accounts in the appropriate OU　(_EMPLOYEES)
    attempt to log into Client-1 with one of the accounts (take note of the password in the script)
+<<<<<<< HEAD
 
 __
+=======
+_
+<h2>End of Lab</h2>
+>>>>>>> c5b9608fc102429c3dca10a0aba64c37ab446bc5
