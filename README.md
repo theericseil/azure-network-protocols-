@@ -87,6 +87,10 @@ Create a Domain Admin user within the domain
 5. Log out / close the connection to DC-1 and log back in as “mydomain.com\jane_admin”
    User jane_admin asadmin account
 
+  <img src="ADS_1.png" alt="osTicket logo"/> 
+
+  <img src="ADS_2.png" alt="osTicket logo"/>
+
 Client Admin Side
 
 1. Login to Client-1 as the original local admin (labuser) and join it to the domain (computer will restart)
@@ -95,6 +99,13 @@ Client Admin Side
 
 3. Create a new OU named “_CLIENTS” and drag Client-1 into there
 
+<img src="Organizational Unit_1.png" alt="osTicket logo"/>
+
+<img src="Organizational Unit_2.png" alt="osTicket logo"/>
+
+<img src="Organizational Unit_3.png" alt="osTicket logo"/>
+
+<img src="Organizational Unit_4.png" alt="osTicket logo"/>
 
 Create a bunch of additional users and attempt to log into client-1 with one of the users
 
@@ -110,27 +121,3 @@ Create a bunch of additional users and attempt to log into client-1 with one of 
    attempt to log into Client-1 with one of the accounts (take note of the password in the script)
 
 __
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
