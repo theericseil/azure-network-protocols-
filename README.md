@@ -31,6 +31,12 @@ Setup Domain Controller in Azure
 
 5. Log into the VM and disable the Windows Firewall (for testing connectivity)
 
+<img src="Resource Group-01.png" alt="osTicket logo"/>
+
+<img src="Virtual Network-01.png" alt="osTicket logo"/>
+
+<img src="osticket-post12.png" alt="osTicket logo"/>
+
 Setup Client in Azure
 
 1. Create the Client VM (Windows 11 Pro) named “Client-1”
@@ -50,6 +56,14 @@ Setup Client in Azure
 9. From Client-1, open PowerShell and run ipconfig /all
 
 10. The output for the DNS settings should show DC-1’s private IP Address
+
+<img src="Client-DNS1.png" alt="osTicket logo"/>
+
+<img src="Client-1-PI.png" alt="osTicket logo"/>
+
+<img src="DC-1-A.png" alt="osTicket logo"/>
+
+<img src="DC-1-B.png" alt="osTicket logo"/>
 
 <h2>Deployment and Configuration Steps</h2>
 Install Active Directory
